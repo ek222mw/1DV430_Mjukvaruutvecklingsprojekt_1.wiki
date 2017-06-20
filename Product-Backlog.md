@@ -2,7 +2,7 @@
 
 ## Referenser
 
-[Vision](https://github.com/1dv430/ek222mw-project/wiki/Projektvision) Metal/Rock Wiki  
+[Vision](https://github.com/ek222mw/1DV430_Mjukvaruutvecklingsprojekt_1/wiki/Projektvision) Metal/Rock Wiki  
 
 Här beskrivs bakgrund, användargrupper och baskrav.  
 
@@ -93,4 +93,4 @@ Medlemmarna måste registrera sig och logga in för att sätta ett betyg, skapa 
 Metal/Rock Wiki skall grafiskt utformas som den befintliga webbsidan i fråga om färg och form. En medlem skall inte se eller känna någon skillnad jämfört med webbsidan när den loggar in.
 
 ## Referens till testfall
-För att hitta testfallen till användningsfallen gå till testspecifikationen med följande [länk](https://github.com/1dv430/ek222mw-project/wiki/Testspecifikation)
+För att hitta testfallen till användningsfallen gå till testspecifikationen med följande [länk](https://github.com/ek222mw/1DV430_Mjukvaruutvecklingsprojekt_1/wiki/Testspecifikation)
