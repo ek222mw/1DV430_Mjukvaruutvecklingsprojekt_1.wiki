@@ -5,7 +5,7 @@
 * Automatiska och manuella enhetstester
 
 ### Länk till automatiska tester
-* [Tests](https://github.com/1dv430/ek222mw-project/blob/master/test/index.js)
+* [Tests](https://github.com/ek222mw/1DV430_Mjukvaruutvecklingsprojekt_1/blob/master/test/index.js)
 
 ### Funktioner som kommer att testas
 * Test: Registrering användare, Krav: AF 1.1, 2.1
