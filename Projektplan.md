@@ -12,4 +12,4 @@ Syftet med detta projekt är att vässa mina egenskaper inom Node.js och andra v
 ## Projektets övergripande mål
 Jag hänvisar till alla baskraven i min projektvision som övergripande mål.
 
-![Tidsplan projekt](https://github.com/1dv430/ek222mw-project/blob/master/tidsplan_projektplan.png)
+![Tidsplan projekt](https://github.com/ek222mw/1DV430_Mjukvaruutvecklingsprojekt_1/blob/master/tidsplan_projektplan.png)
